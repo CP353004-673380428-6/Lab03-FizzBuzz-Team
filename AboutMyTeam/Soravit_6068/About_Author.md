@@ -1,0 +1,5 @@
+Author: นายสรวิศ สุคงเจริญ
+My personal quote: Never give up
+Don't wait for something outside of yourself to make your dream comes true.
+I am responsible for: Fizz
+Semester 2/2569
